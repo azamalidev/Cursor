@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neura AI — Build with AI. Faster.</title>
+  <meta name="description" content="A modern AI landing page template. Clean, responsive, and fast." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-blur" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-text">Neura<span class="brand-badge">AI</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#templates">Templates</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="button ghost" href="#templates">See templates</a>
+        <a class="button primary" href="#get-started">Get started</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="eyebrow">Introducing <strong>Neura AI</strong></div>
+        <h1 class="headline text-gradient">Build with AI. Faster.</h1>
+        <p class="subhead">Ship AI features in days, not months. Powerful SDKs, stunning templates, and production-ready infrastructure—all in one place.</p>
+        <div class="cta-group">
+          <a class="button primary xl" href="#get-started">Launch app</a>
+          <a class="button ghost xl" href="#templates">Explore templates</a>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="code-panel" role="figure" aria-label="Prompt to response example">
+            <div class="code-panel-header">
+              <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="tabs" aria-hidden="true">
+                <span class="tab active">Prompt</span>
+                <span class="tab">Response</span>
+              </div>
+            </div>
+            <pre class="code"><code>// Generate a product launch tweet thread for a new AI note-taking app
+
+PROMPT
+"""
+Write a concise 5-tweet launch thread. Tone: excited, clear, practical.
+Highlight: privacy-by-default, offline-first, and seamless sync.
+Call to action with a short URL.
+"""
+
+// SDK (TypeScript)
+const client = new Neura({ apiKey: process.env.NEURA_KEY });
+const thread = await client.generate({
+  system: "You are a concise product marketer.",
+  instructions: prompt,
+  temperature: 0.7,
+});
+console.log(thread);
+</code></pre>
+          </div>
+
+          <div class="stat-cards">
+            <div class="stat-card">
+              <div class="stat-label">Time to ship</div>
+              <div class="stat-value">↓ 84%</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Latency</div>
+              <div class="stat-value">~ 120ms</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Models</div>
+              <div class="stat-value">50+</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">Everything you need to go live</h2>
+        <p class="section-subtitle">From prototype to production with one platform.</p>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="icon">⚡</div>
+            <h3>Unified AI SDK</h3>
+            <p>One client for chat, tools, image, and embeddings—typed and tree-shakeable.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">🧠</div>
+            <h3>Model router</h3>
+            <p>Smart routing across providers with fallbacks, guardrails, and retries.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">🖼️</div>
+            <h3>Beautiful templates</h3>
+            <p>Prebuilt UIs for chat, agents, and tools. Drop-in and customize.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">🔐</div>
+            <h3>Security first</h3>
+            <p>Row-level auth, signed requests, and built-in rate limiting.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">📈</div>
+            <h3>Observability</h3>
+            <p>Streaming logs, prompts, and cost tracking with exportable traces.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">🧩</div>
+            <h3>Tooling</h3>
+            <p>Schema-safe tools with automatic UI forms and validation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="templates" class="section subdued">
+      <div class="container">
+        <h2 class="section-title">Production-ready templates</h2>
+        <p class="section-subtitle">Start with a template and ship today.</p>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-media gradient-sheen"></div>
+            <div class="card-body">
+              <h3>Chat assistant</h3>
+              <p>Streaming chat with tools, memory, and file uploads.</p>
+              <a class="button ghost" href="#">Preview</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media gradient-sheen"></div>
+            <div class="card-body">
+              <h3>RAG search</h3>
+              <p>Index, retrieve, and cite with built-in evaluators.</p>
+              <a class="button ghost" href="#">Preview</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media gradient-sheen"></div>
+            <div class="card-body">
+              <h3>Image studio</h3>
+              <p>Generate, edit, upscale, and batch export.</p>
+              <a class="button ghost" href="#">Preview</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2 class="section-title">Simple, scalable pricing</h2>
+        <p class="section-subtitle">Start free. Upgrade when you grow.</p>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-header">
+              <h3>Starter</h3>
+              <div class="price">$0<span>/mo</span></div>
+              <p class="muted">For prototypes and hobby projects</p>
+            </div>
+            <ul class="feature-list">
+              <li>Up to 500 requests</li>
+              <li>Community support</li>
+              <li>Basic analytics</li>
+            </ul>
+            <a class="button ghost full" href="#">Get started</a>
+          </article>
+
+          <article class="price-card highlight">
+            <div class="price-header">
+              <h3>Pro</h3>
+              <div class="price">$29<span>/mo</span></div>
+              <p class="muted">For startups and small teams</p>
+            </div>
+            <ul class="feature-list">
+              <li>100k requests</li>
+              <li>Priority support</li>
+              <li>Advanced analytics</li>
+            </ul>
+            <a class="button primary full" href="#">Upgrade</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-header">
+              <h3>Enterprise</h3>
+              <div class="price">Custom</div>
+              <p class="muted">For large-scale production</p>
+            </div>
+            <ul class="feature-list">
+              <li>SLA & SSO</li>
+              <li>Dedicated support</li>
+              <li>On-prem options</li>
+            </ul>
+            <a class="button ghost full" href="#">Contact sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section subdued">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq-grid">
+          <details>
+            <summary>Which models are supported?</summary>
+            <p>OpenAI, Anthropic, Google, Mistral, Meta, and open-source models via standardized adapters.</p>
+          </details>
+          <details>
+            <summary>How do you handle security?</summary>
+            <p>Signed requests, least-privilege keys, encrypted storage, and audit logs across all endpoints.</p>
+          </details>
+          <details>
+            <summary>Can I self-host?</summary>
+            <p>Yes—Docker images and Terraform modules are provided for private deployments.</p>
+          </details>
+          <details>
+            <summary>Is there a free tier?</summary>
+            <p>Yes—our Starter plan includes enough usage to build and test prototypes.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-text">Neura<span class="brand-badge">AI</span></span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Docs</a>
+        <a href="#">Status</a>
+      </nav>
+      <div class="copy">© <span id="year"></span> Neura, Inc.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Set the copyright year
+    const y = new Date().getFullYear();
+    const el = document.getElementById('year');
+    if (el) el.textContent = y;
+  </script>
+</body>
+</html>
